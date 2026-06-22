@@ -50,6 +50,23 @@ body {
 h1 {
   font-size: 2rem;
   margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-image-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.8rem;
+}
+
+.header-image {
+  width: 180px;
+  height: auto;
+  border-radius: 18px;
+  object-fit: cover;
+  display: block;
 }
 
 .subtitle {
@@ -84,9 +101,9 @@ button:active {
   display: flex;
   align-items: center;
   gap: 1rem;
-  background: rgba(255, 255, 255, 0.18);
-  border-radius: 18px;
-  padding: 0.75rem;
+  background: none;
+  border-radius: 0;
+  padding: 0;
 }
 
 .fortune-image {
